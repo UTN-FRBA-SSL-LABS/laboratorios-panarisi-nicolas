@@ -1,0 +1,5 @@
+# Executable files (without extension)
+/programa
+/programa_debug
+/programa_ci
+/programa_enlazado
